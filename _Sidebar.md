@@ -1,4 +1,4 @@
-**Browse**
+# Browse
 
 * [Introduction](Introduction.md)
 * [Types of vocabularies](Types-of-vocabularies.md)
