@@ -1,6 +1,6 @@
 # Browse
 
-* [Introduction](Introduction.md)
-* [Types of vocabularies](Types-of-vocabularies.md)
-* [Aim](Aim.md)
-* [Hosting vocabularies in LCD](Hosting-vocabularies-in-LCD.md)
+* [Introduction](Introduction)
+* [Types of vocabularies](Types-of-vocabularies)
+* [Aim](Aim)
+* [Hosting vocabularies in LCD](Hosting-vocabularies-in-LCD)
