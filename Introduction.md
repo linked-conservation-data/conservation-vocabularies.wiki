@@ -1,4 +1,5 @@
-# Introduction
+Introduction
+========
 
 Words matter. In conservation we select the terms we use in our documentation with specificity. The ‘knocked corner’ on a pamphlet is different from a ‘dog eared corner’. The identification of an adhesive mix used on a spine lining will impact success for later removal. Communicating clearly and specifically about the words we use in our treatment documentation is critical to our work.
 
