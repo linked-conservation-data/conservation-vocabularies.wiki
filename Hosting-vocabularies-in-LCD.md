@@ -5,7 +5,7 @@ This section of the guidelines are for vocabulary maintainers who do not have th
 
 ### Applies to
 
-This process applies to [word-lists](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.2trak6tz7dds).
+This process applies to [word-lists](Types-of-vocabularies#lists).
 
 ### Purpose
 
@@ -13,7 +13,7 @@ To clarify the context within which terms should be used, especially when they a
 
 ### How
 
-This requires a survey of the records produced with the word-list to confirm how the terms are used in practice. This includes writing a (short) description of the meaning of the term. This description is known as ‘scope note’. This is not meant to be an accurate definition, but clear enough to encapsulate the overall concept. For a term that has been used to mean different things in different records (polysemy), a copy of the term for each meaning is needed, followed by a qualifier to avoid confusion. For example ‘lining’ may refer to both the process of strengthening an object and to the component added. These two are given different entries in the AAT: [lining (process)](http://vocab.getty.edu/page/aat/300162124) and [lining (material)](http://vocab.getty.edu/page/aat/300227846), (also see section [Terms with multiple concepts](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.ev1p0of5u4wp)). 
+This requires a survey of the records produced with the word-list to confirm how the terms are used in practice. This includes writing a (short) description of the meaning of the term. This description is known as ‘scope note’. This is not meant to be an accurate definition, but clear enough to encapsulate the overall concept. For a term that has been used to mean different things in different records (polysemy), a copy of the term for each meaning is needed, followed by a qualifier to avoid confusion. For example ‘lining’ may refer to both the process of strengthening an object and to the component added. These two are given different entries in the AAT: [lining (process)](http://vocab.getty.edu/page/aat/300162124) and [lining (material)](http://vocab.getty.edu/page/aat/300227846), (also see section [Terms with multiple concepts]()). 
 
 ### Output
 
@@ -34,9 +34,9 @@ This process is required for vocabularies held in formats which cannot be proces
 
 Methods depend on the format. A simple but time-consuming method is transcribing text into a spreadsheet or database form by hand.
 
-More complex methods may require [scraping websites](https://en.wikipedia.org/wiki/Web_scraping) and automatically identifying tagged text of interest. The process involves writing a script to load webpages holding vocabulary information, extracting it and storing it in a structured document. An example of doing this on the Smithsonian Painting Conservation Glossary using a script can be found in section: [Encoding Python script](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.rb4qdwamhbul). In other cases it may require transforming tagged text to a new structure, for example using [XSLT](https://en.wikipedia.org/wiki/XSLT) to simplify an elaborate HTML page. Tools such as [Tabula](https://tabula.technology/) can help with extracting records from a PDF file.
+More complex methods may require [scraping websites](https://en.wikipedia.org/wiki/Web_scraping) and automatically identifying tagged text of interest. The process involves writing a script to load webpages holding vocabulary information, extracting it and storing it in a structured document. An example of doing this on the Smithsonian Painting Conservation Glossary using a script can be found in section: [Encoding Python script](Example-process#encoding-python-scipt). In other cases it may require transforming tagged text to a new structure, for example using [XSLT](https://en.wikipedia.org/wiki/XSLT) to simplify an elaborate HTML page. Tools such as [Tabula](https://tabula.technology/) can help with extracting records from a PDF file.
 
-It is likely that the process of encoding is simplified when identifiers are used for concepts and possibly for labels. These identifiers would offer unambiguous references to concepts and labels at local level. Maintainers should consider the next section ([Producing URIs](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.gbplbhy1sd1f)) before establishing local identifiers during encoding.
+It is likely that the process of encoding is simplified when identifiers are used for concepts and possibly for labels. These identifiers would offer unambiguous references to concepts and labels at local level. Maintainers should consider the next section ([Producing URIs](Hosting-vocabularies-in-LCD#producing-uris)) before establishing local identifiers during encoding.
 
 ### Output
 
@@ -73,9 +73,9 @@ Or an XML file with XML elements:
 
 ### Applies to
 
-This process is required for all vocabularies which do not already provide URIs (see [Vocabularies expressed in SKOS](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.akfwwdo77v1m)) for each of their concepts.
+This process is required for all vocabularies which do not already provide URIs (see [Vocabularies expressed in SKOS](Types-of-vocabularies#vocabularies-expressed-in-skos)) for each of their concepts.
 
-**Ideally URIs should be created and maintained long-term as described in this section by the vocabulary maintainer. If the technicalities of creating the URIs make the process too resource intensive, then contact the [LCD repository maintainers](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.1hw1b43gbh7g) for suggestions.**
+**Ideally URIs should be created and maintained long-term as described in this section by the vocabulary maintainer. If the technicalities of creating the URIs make the process too resource intensive, then contact the [LCD repository maintainers](Repository-maintainers) for suggestions.**
 
 ### Purpose
 
@@ -117,7 +117,7 @@ Where:
 
 **vocabularyName** as before.
 
-**conceptId** is the local identifier of the concept as produced during encoding (see [Encoding records](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.gns7lncqftvw)). Note that this follows `/concept/` in the URI to indicate to a human agent that this corresponds to a vocabulary entry.
+**conceptId** is the local identifier of the concept as produced during encoding (see [Encoding records](Hosting-vocabularies-in-LCD#encoding-records)). Note that this follows `/concept/` in the URI to indicate to a human agent that this corresponds to a vocabulary entry.
 
 #### Managing w3id.org URIs
 
@@ -125,7 +125,7 @@ The w3id.org project offers redirection for URIs of a vocabulary. The idea is th
 
 ### Output
 
-Producing the URIs and associating them with the concepts improves the [output](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.k8uj8syhl987) described in section [Encoding records](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.gns7lncqftvw) by replacing the local identifiers of concepts with global ones (note that this also applies to links to broader and related concepts). For example, if we assign a vocabulary name ‘spg’ to the Smithsonian Painting Conservation Glossary, we have:
+Producing the URIs and associating them with the concepts improves the [output](Hosting-vocabularies-in-LCD#output-1) described in section [Encoding records](Hosting-vocabularies-in-LCD#encoding-records) by replacing the local identifiers of concepts with global ones (note that this also applies to links to broader and related concepts). For example, if we assign a vocabulary name ‘spg’ to the Smithsonian Painting Conservation Glossary, we have:
 
 | concept URI | term | scope note | broader concept | related concept |
 | --- | --- | --- | --- | --- |
@@ -161,7 +161,7 @@ Or an XML file with tags:
 
 This process applies to all vocabularies submitted to the LCD repository.
 
-**Ideally the output from the previous section should be exported to SKOS as described in this section. If the technicalities of exporting to SKOS make the process too resource intensive, then LCD accepts submissions of tabular data from the last section’s [output](.) for upload to the LCD repository (see [How to upload to the LCD repository](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.3se5edvxcrn3)).**
+**Ideally the output from the previous section should be exported to SKOS as described in this section. If the technicalities of exporting to SKOS make the process too resource intensive, then LCD accepts submissions of tabular data from the last section’s [output](Hosting-vocabularies-in-LCD#output-2) for upload to the LCD repository (see [How to upload to the LCD repository](How-to-upload-to-the-LCD-repository)).**
 
 ### Purpose
 
@@ -169,7 +169,7 @@ To convert vocabulary data into a consistent SKOS syntax.
 
 ### How
 
-This process involves taking the [output](.) as described in section [Producing URIs](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.gbplbhy1sd1f) and encoding it into a format widely recognised by relevant software (a good test is to check whether it is parsable by the OWLAPI library). This could result into the [turtle](https://en.wikipedia.org/wiki/Turtle_(syntax)) syntax for encoding SKOS data using the principles of the [Resource Description Framework](https://en.wikipedia.org/wiki/Resource_Description_Framework). Software like [SKOS Play](http://labs.sparna.fr/skos-play/) can assist with transforming CSV files into SKOS turtle. Depending on availability and familiarity of tools, maintainers may choose to use alternative tools such as [3M](https://isl.ics.forth.gr/3M/) (for XML), [Karma](https://usc-isi-i2.github.io/karma/) and [STELETO](https://github.com/cbinding/STELETO). This resource may also be useful: https://www.w3.org/wiki/ConverterToRdf. A scenario illustrating conversion of CSV vocabulary data to SKOS uses this example spreadsheet with some of the Smithsonian Painting Conservation Glossary: [here](https://docs.google.com/spreadsheets/d/1RgR4zfDAIjc53Kywovpjd-TSwvDoweYldlSQtBxcSFU/edit?usp=sharing). 
+This process involves taking the [output](.) as described in section [Producing URIs](Hosting-vocabularies-in-LCD#producing-uris) and encoding it into a format widely recognised by relevant software (a good test is to check whether it is parsable by the OWLAPI library). This could result into the [turtle](https://en.wikipedia.org/wiki/Turtle_(syntax)) syntax for encoding SKOS data using the principles of the [Resource Description Framework](https://en.wikipedia.org/wiki/Resource_Description_Framework). Software like [SKOS Play](http://labs.sparna.fr/skos-play/) can assist with transforming CSV files into SKOS turtle. Depending on availability and familiarity of tools, maintainers may choose to use alternative tools such as [3M](https://isl.ics.forth.gr/3M/) (for XML), [Karma](https://usc-isi-i2.github.io/karma/) and [STELETO](https://github.com/cbinding/STELETO). This resource may also be useful: https://www.w3.org/wiki/ConverterToRdf. A scenario illustrating conversion of CSV vocabulary data to SKOS uses this example spreadsheet with some of the Smithsonian Painting Conservation Glossary: [here](https://docs.google.com/spreadsheets/d/1RgR4zfDAIjc53Kywovpjd-TSwvDoweYldlSQtBxcSFU/edit?usp=sharing). 
 
 ### Output
 
@@ -211,7 +211,7 @@ spgc:5 a skos:Concept;
 
 This process applies to all vocabularies submitted to the LCD repository.
 
-**Ideally the output from the previous section should be packaged with version information as explained in this section. If the technicalities of packaging make the process too resource intensive, then the [repository maintainers](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.1hw1b43gbh7g) can help. Alternatively, provide clear versioning information and a separate LICENSE file as explained in [How to upload to the LCD repository](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.3se5edvxcrn3).**
+**Ideally the output from the previous section should be packaged with version information as explained in this section. If the technicalities of packaging make the process too resource intensive, then the [repository maintainers](Repository-maintainers) can help. Alternatively, provide clear versioning information and a separate LICENSE file as explained in [How to upload to the LCD repository](How-to-upload-to-the-LCD-repository).**
 
 ### Purpose
 
@@ -219,12 +219,12 @@ To format vocabulary data as versioned datasets. This is useful because versione
 
 ### How
 
-This process involves taking the [output](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.jtih6r1cxtf4) as described in section [Exporting to SKOS](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.gnudz08u80su) and assigning the version of the produced dataset. Versioning and provenance metadata should be included in the same dataset file as vocabulary data. We propose the following:
+This process involves taking the [output](Hosting-vocabularies-in-LCD#output-3) as described in section [Exporting to SKOS](Hosting-vocabularies-in-LCD#exporting-to-skos) and assigning the version of the produced dataset. Versioning and provenance metadata should be included in the same dataset file as vocabulary data. We propose the following:
 
-* that the vocabulary version URI (see [URIs for vocabularies](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.7vymegkw3d5w)) is used as a dataset identifier
+* that the vocabulary version URI (see [Producing URIs](Hosting-vocabularies-in-LCD#producing-uris)) is used as a dataset identifier
 * that the version (or other provenance) information is related to the dataset identifier using relationships provided by the [Dublin Core](https://dublincore.org/) (DC), [RDF Schema](https://www.w3.org/TR/rdf-schema/) (RDFS) and [Web Ontology Language](https://www.w3.org/TR/owl2-overview/) (OWL) schemas
 
-A simple way to do that is to use the [TriG](https://en.wikipedia.org/wiki/TriG_(syntax)) syntax with minimal changes to the [output](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.jtih6r1cxtf4) shown in the [Exporting to SKOS](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.gnudz08u80su) section.
+A simple way to do that is to use the [TriG](https://en.wikipedia.org/wiki/TriG_(syntax)) syntax with minimal changes to the [output](Hosting-vocabularies-in-LCD#output-3) shown in the [Exporting to SKOS](Hosting-vocabularies-in-LCD#exporting-to-skos) section.
 
 Note that the automatic transformation of CSV to TriG using SKOSPlay does **not** produce a valid output.
 

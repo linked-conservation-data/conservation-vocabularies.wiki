@@ -2,7 +2,7 @@
 
 ## Accepted formats
 
-LCD should ideally hold SKOS files (preferably using the TriG syntax). If producing such files is technically too demanding, then tabular data in CSV format can be used instead. [LCD repository maintainers](.) will undertake the task of converting CSV files to SKOS TriG files.
+LCD should ideally hold SKOS files (preferably using the TriG syntax). If producing such files is technically too demanding, then tabular data in CSV format can be used instead. [LCD repository maintainers](.Repository-maintainers) will undertake the task of converting CSV files to SKOS TriG files.
 
 ### CSV templates
 
@@ -26,7 +26,7 @@ If SKOS is submitted then before uploading any files to the LCD repository valid
 
 ## LCD repository
 
-**If the technicalities of uploading data to the LCD repository makes the process too resource intensive, then files can be emailed to one of the [LCD repository maintainers]().**
+**If the technicalities of uploading data to the LCD repository makes the process too resource intensive, then files can be emailed to one of the [LCD repository maintainers](Repository-maintainers).**
 
 Uploading files with encoded vocabularies or alignment data to the LCD repository requires the following procedure:
 
@@ -58,7 +58,7 @@ Matching files:
 
 ## Constraints of use
 
-Vocabularies should be available for use as explained in [License](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.jo2zhnjwxqdh). The way that a vocabulary is shared depends on the format used. For turtle and CSV files a separate file should be uploaded over here:
+Vocabularies should be available for use as explained in [License](Introduction#license). The way that a vocabulary is shared depends on the format used. For turtle and CSV files a separate file should be uploaded over here:
 
 `./vocabs/`**vocabularyName**`/LICENSE`
 

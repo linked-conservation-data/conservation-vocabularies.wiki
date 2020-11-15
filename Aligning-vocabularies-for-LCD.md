@@ -14,7 +14,7 @@ LCD has chosen the [Getty Art & Architecture Thesaurus](https://www.getty.edu/re
 
 #### Missing terms in AAT
 
-While AAT is considered as a hub thesaurus for LCD, its coverage may not be adequate in some areas of conservation. This means that in some cases new concepts will need to be submitted for inclusion in the AAT. The LCD consortium can submit terms to the AAT on behalf of vocabulary maintainers. To initiate this process, vocabulary maintainers can upload a CSV file (see [How to upload to the LCD repository](.)) with the concept id, preferred label, scope note and proposed AAT broader term alongside a bibliographical reference of the concept being used with that label. A template file can be used for this which can be found [here](https://docs.google.com/spreadsheets/d/1vuQljPHQFpE8x7OOX7i_eI668XH3udqLIR9PXPWB1Cw/edit?usp=sharing). Independent submissions of new terms to the AAT can also be done over [here](http://vocabcontrib.getty.edu/web-form/login.aspx) (requires an account). More information about this process can be found [here](https://www.getty.edu/research/tools/vocabularies/contribute.html#quick_ref). Please note that contributing concepts to the AAT requires agreeing to the [Getty Data Contribution and License Agreement](https://www.getty.edu/research/tools/vocabularies/contribute_terms.html) in addition to the recommended [LCD licenses](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.jo2zhnjwxqdh).
+While AAT is considered as a hub thesaurus for LCD, its coverage may not be adequate in some areas of conservation. This means that in some cases new concepts will need to be submitted for inclusion in the AAT. The LCD consortium can submit terms to the AAT on behalf of vocabulary maintainers. To initiate this process, vocabulary maintainers can upload a CSV file (see [How to upload to the LCD repository](.)) with the concept id, preferred label, scope note and proposed AAT broader term alongside a bibliographical reference of the concept being used with that label. A template file can be used for this which can be found [here](https://docs.google.com/spreadsheets/d/1vuQljPHQFpE8x7OOX7i_eI668XH3udqLIR9PXPWB1Cw/edit?usp=sharing). Independent submissions of new terms to the AAT can also be done over [here](http://vocabcontrib.getty.edu/web-form/login.aspx) (requires an account). More information about this process can be found [here](https://www.getty.edu/research/tools/vocabularies/contribute.html#quick_ref). Please note that contributing concepts to the AAT requires agreeing to the [Getty Data Contribution and License Agreement](https://www.getty.edu/research/tools/vocabularies/contribute_terms.html) in addition to the recommended [LCD licenses](Introduction#license).
 
 #### Choosing individual vocabularies
 
@@ -30,7 +30,7 @@ The SKOS properties that vocabulary maintainers are encouraged to use for matchi
 
 #### Hierarchical properties
 
-These include the properties `skos:broadMatch` and `skos:narrowMatch` which serve the same purpose as `skos:broader` and `skos:narrower` discussed in the section [SKOS vocabularies](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.akfwwdo77v1m), only that they apply to concepts across different vocabularies.
+These include the properties `skos:broadMatch` and `skos:narrowMatch` which serve the same purpose as `skos:broader` and `skos:narrower` discussed in the section [SKOS vocabularies](Types-of-vocabularies#vocabularies-expressed-in-skos), only that they apply to concepts across different vocabularies.
 
 #### Equivalence properties
 
@@ -59,12 +59,12 @@ The process can be undertaken manually on general purpose software such as sprea
 
 ### Output
 
-The output of this process is a separate file with the matching statements between the two vocabularies. VISTA produces matching records in SKOS TriG files which are ready to be uploaded to the LCD repository. VMT produces CSV files which can be converted to SKOS as explained in sections: [Exporting to SKOS](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.gnudz08u80su) and [Packaging SKOS](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.q7zz7gpjgy3i). Other tools may be used for this process including [SSSOM](https://github.com/OBOFoundry/SSSOM) which provides a standard for mapping across vocabularies. Nevertheless the resulting file should follow the same format.
+The output of this process is a separate file with the matching statements between the two vocabularies. VISTA produces matching records in SKOS TriG files which are ready to be uploaded to the LCD repository. VMT produces CSV files which can be converted to SKOS as explained in sections: [Exporting to SKOS](Hosting-vocabularies-in-LCD#exporting-to-skos) and [Packaging SKOS](Hosting-vocabularies-in-LCD#packaging-the-dataset). Other tools may be used for this process including [SSSOM](https://github.com/OBOFoundry/SSSOM) which provides a standard for mapping across vocabularies. Nevertheless the resulting file should follow the same format.
 
 A URI has to be created to identify the produced alignment result and may look like this: `https://w3id.org/`**vocab**`/align/`**local_vocabularyName**`-to-`**remote_vocabularyName**`/version`
 
 
-**Ideally the output from matching should be submitted as a SKOS TriG syntax file as explained next. If the technicalities of producing such file make the process too resource intensive, then tabular data in the form of a CSV file can be submitted (see [Uploading to LCD](https://docs.google.com/document/d/1XyRQ9jq-M7nu2_y2EH6aU_ay9YlUW76u4cG_1WEhFIw/edit?ts=5eb328f6#heading=h.3se5edvxcrn3)).**
+**Ideally the output from matching should be submitted as a SKOS TriG syntax file as explained next. If the technicalities of producing such file make the process too resource intensive, then tabular data in the form of a CSV file can be submitted (see [Uploading to LCD](How-to-upload-to-the-LCD-repository)).**
 
 For the above example the TriG syntax may look like this:
 
