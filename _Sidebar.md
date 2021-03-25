@@ -8,3 +8,4 @@
 * [How to upload to the LCD repository](How-to-upload-to-the-LCD-repository)
 * [Quick start](Quick-start)
 * [Example process](Example-process)
+* [Repository maintainers](Repository-maintainers)

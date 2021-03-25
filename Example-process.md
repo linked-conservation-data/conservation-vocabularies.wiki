@@ -2,6 +2,8 @@
 
 For the purposes of this document we have selected an example based on the Painting Conservation Glossary from the Smithsonian Conservation Institute available [here](https://www.si.edu/mci/english/learn_more/taking_care/painting_glossary.html).
 
+**Note:** the URIs used in this example have not been registered with the w3id.org repository and are only here for the purposes of the example.
+
 ## Hosting
 
 ### Encoding Python script
@@ -59,12 +61,26 @@ The above list includes terms which refer to more than one concepts, such as `ht
 
 The resulting CSV file can be found [here](attachments/smithsonian-disambiguation-1563652508.csv)
 
-### Build hierarchies (missing step)
+### Build hierarchies
 
-### XLSX file for SKOS Play conversion
+The CSV file is then re-formatted and saved as .xlsx based on the [template provided by the SKOS Play website](https://labs.sparna.fr/skos-play/convert#excel-file-structure). The file can be found [here](attachments/smithsonian-publish.xlsx). Notice that in this file concepts have been marked as broader to other concepts. Related links have also been established.
 
-CSV file is then re-formatted and saved as .xlsx based on the [template provided by the SKOS Play website](https://labs.sparna.fr/skos-play/convert#excel-file-structure). The file can be found [here](attachments/smithsonian-disambiguation-1283416454.xlsx).
+#### XLSX file for SKOS Play conversion
 
-The SKOS Play conversion results in a Turtel file as shown [here](attachments/smithsonian-disambiguation-538863439.ttl).
+The [SKOS Play conversion](https://skos-play.sparna.fr/play/convert) results in a Turtle file as shown [here](attachments/smithsonian-publish.ttl).
 
-### Align with AAT (missing step)
+#### Packaging as Trig
+
+The Turtle file from the last step can be packaged with a version for uploading to the repository. The complete Turtle file can be seen online here: [spg-20210325.trig](https://github.com/linked-conservation-data/conservation-vocabularies/blob/master/vocabs/spg/spg-20210325.trig).
+
+## Align with AAT
+
+A similar .xlsx file is used to match vocabulary concepts to the AAT. This is done manually by domain experts, i.e. in this case a conservator with relevant experience. This template file does not include scope notes, broader concepts or related concepts. Instead it includes the required SKOS properties for matching. The file can be seen [here](attachments/smithsonian-align.xlsx).
+
+#### XLSX file for SKOS Play conversion
+
+The [SKOS Play conversion](https://skos-play.sparna.fr/play/convert) results in a Turtle file as shown [here](attachments/smithsonian-align.ttl).
+
+#### Packaging as Trig
+
+The Turtle file from the last step can be packaged with a version for uploading to the repository. The complete Turtle file can be seen online here: [conservation-vocabularies/spg-20210325--aat-20200518.trig](https://github.com/linked-conservation-data/conservation-vocabularies/blob/master/align/spg--aat/spg-20210325--aat-20200518.trig)
